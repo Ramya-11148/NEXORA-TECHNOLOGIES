@@ -1,0 +1,154 @@
+/* ==========================================================================
+   NEXORA TECHNOLOGIES — Design System Tokens
+   "Beyond Technology. Into Tomorrow."
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-obsidian: #0b100e;
+  --color-emerald: #14251d;
+  --color-emerald-deep: #0f1b15;
+  --color-emerald-soft: #1b3127;
+  --color-lime: #c6f36a;
+  --color-lime-bright: #d4fb7f;
+  --color-lime-muted: #9ec550;
+  --color-mint: #8ee6c1;
+  --color-mint-soft: #6cc9a3;
+  --color-ivory: #f5f5ec;
+  --color-ivory-muted: #dadad0;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: clamp(1.25rem, 1.5vw, 1.5rem);
+  --text-2xl: clamp(1.6rem, 2.5vw, 2.25rem);
+  --text-3xl: clamp(2.1rem, 3.6vw, 3.25rem);
+  --text-4xl: clamp(2.6rem, 5vw, 4.5rem);
+  --text-hero: clamp(3rem, 6.8vw, 6.2rem);
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+  --space-12: 5.5rem;
+  --space-16: 7.5rem;
+
+  /* Layout */
+  --container-max: 1320px;
+  --container-narrow: 920px;
+  --nav-height: 82px;
+
+  /* Radii */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 36px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --transition-fast: 200ms var(--ease-out);
+  --transition-base: 360ms var(--ease-out);
+  --transition-slow: 640ms var(--ease-out);
+
+  /* Z-index Layers */
+  --z-base: 1;
+  --z-glow: 2;
+  --z-nav: 100;
+  --z-drawer: 120;
+  --z-modal: 200;
+  --z-loader: 999;
+}
+
+/* Dark Theme (Default Futuristic Luxury) */
+[data-theme='dark'] {
+  --bg-primary: #0b100e;
+  --bg-secondary: #0f1814;
+  --bg-elevated: #14251d;
+  --bg-surface: rgba(20, 37, 29, 0.58);
+  --bg-surface-strong: rgba(20, 37, 29, 0.85);
+  --bg-glass: rgba(15, 27, 21, 0.62);
+  --bg-input: rgba(11, 16, 14, 0.72);
+  --bg-nav: rgba(11, 16, 14, 0.94);
+  --bg-badge: rgba(198, 243, 106, 0.1);
+  --bg-badge-mint: rgba(142, 230, 193, 0.1);
+
+  --text-primary: #f5f5ec;
+  --text-secondary: rgba(245, 245, 236, 0.74);
+  --text-muted: rgba(245, 245, 236, 0.5);
+  --text-inverse: #0b100e;
+
+  --accent-primary: #c6f36a;
+  --accent-primary-hover: #d4fb7f;
+  --accent-secondary: #8ee6c1;
+  --accent-text: #0b100e;
+
+  --border-subtle: rgba(245, 245, 236, 0.1);
+  --border-strong: rgba(245, 245, 236, 0.2);
+  --border-accent: rgba(198, 243, 106, 0.4);
+  --border-mint: rgba(142, 230, 193, 0.3);
+
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 18px 48px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 28px 80px rgba(0, 0, 0, 0.55);
+  --shadow-lime: 0 0 36px rgba(198, 243, 106, 0.22);
+
+  --grid-line: rgba(142, 230, 193, 0.045);
+  --hero-gradient: radial-gradient(circle at 72% 38%, rgba(198, 243, 106, 0.14), transparent 42%),
+    radial-gradient(circle at 20% 78%, rgba(142, 230, 193, 0.12), transparent 45%),
+    linear-gradient(180deg, #0b100e 0%, #0f1b15 55%, #0b100e 100%);
+  --card-gradient: linear-gradient(145deg, rgba(20, 37, 29, 0.72) 0%, rgba(11, 16, 14, 0.88) 100%);
+}
+
+/* Light Theme (Architectural Ivory Luxury) */
+[data-theme='light'] {
+  --bg-primary: #f5f5ec;
+  --bg-secondary: #ecece1;
+  --bg-elevated: #ffffff;
+  --bg-surface: rgba(255, 255, 255, 0.78);
+  --bg-surface-strong: rgba(255, 255, 255, 0.94);
+  --bg-glass: rgba(245, 245, 236, 0.78);
+  --bg-input: #ffffff;
+  --bg-nav: rgba(245, 245, 236, 0.95);
+  --bg-badge: rgba(20, 37, 29, 0.08);
+  --bg-badge-mint: rgba(20, 37, 29, 0.06);
+
+  --text-primary: #0b100e;
+  --text-secondary: rgba(11, 16, 14, 0.74);
+  --text-muted: rgba(11, 16, 14, 0.54);
+  --text-inverse: #f5f5ec;
+
+  --accent-primary: #14251d;
+  --accent-primary-hover: #0b100e;
+  --accent-secondary: #1e6b52;
+  --accent-text: #c6f36a;
+
+  --border-subtle: rgba(11, 16, 14, 0.1);
+  --border-strong: rgba(11, 16, 14, 0.22);
+  --border-accent: rgba(20, 37, 29, 0.35);
+  --border-mint: rgba(30, 107, 82, 0.28);
+
+  --shadow-sm: 0 8px 24px rgba(11, 16, 14, 0.06);
+  --shadow-md: 0 18px 48px rgba(11, 16, 14, 0.09);
+  --shadow-lg: 0 28px 72px rgba(11, 16, 14, 0.12);
+  --shadow-lime: 0 10px 30px rgba(20, 37, 29, 0.18);
+
+  --grid-line: rgba(20, 37, 29, 0.055);
+  --hero-gradient: radial-gradient(circle at 75% 32%, rgba(198, 243, 106, 0.3), transparent 44%),
+    radial-gradient(circle at 18% 78%, rgba(142, 230, 193, 0.26), transparent 46%),
+    linear-gradient(180deg, #f5f5ec 0%, #eaeade 60%, #f5f5ec 100%);
+  --card-gradient: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(236, 236, 225, 0.72) 100%);
+}

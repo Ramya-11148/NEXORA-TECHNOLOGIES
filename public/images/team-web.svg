@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="g3" cx="72%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#C6F36A" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#14251D"/>
+      <stop offset="100%" stop-color="#0B100E"/>
+    </radialGradient>
+    <linearGradient id="suit3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D3228"/>
+      <stop offset="100%" stop-color="#0B100E"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g3)"/>
+  <g stroke="#8EE6C1" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 160H600M0 320H600M0 480H600M150 0V800M300 0V800M450 0V800"/>
+  </g>
+  <path d="M110 800 C120 585, 198 500, 300 500 C402 500, 480 585, 490 800 Z" fill="url(#suit3)" stroke="#C6F36A" stroke-opacity="0.38" stroke-width="2"/>
+  <circle cx="300" cy="335" r="102" fill="#182C23" stroke="#F5F5EC" stroke-opacity="0.28" stroke-width="2"/>
+  <circle cx="300" cy="335" r="82" fill="#0F1B15"/>
+  <text x="300" y="362" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="78" font-weight="600" fill="#F5F5EC" letter-spacing="-2">DP</text>
+  <rect x="44" y="44" width="124" height="32" rx="16" fill="#0B100E" fill-opacity="0.6" stroke="#C6F36A" stroke-opacity="0.3"/>
+  <text x="106" y="65" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#C6F36A" letter-spacing="2">NX — 03</text>
+</svg>
