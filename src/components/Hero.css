@@ -112,7 +112,6 @@
   width: 100%;
   max-width: 560px;
   aspect-ratio: 3 / 2;
-  background: #000;
   border-radius: var(--radius-xl);
   overflow: hidden;
   border: 1px solid rgba(198, 243, 106, 0.28);
